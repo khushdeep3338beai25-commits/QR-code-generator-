@@ -11,39 +11,6 @@ A lightweight and beginner-friendly QR Code Generator built using **Node.js**. T
 - **qr-image** – QR code generation.
 - **File System (fs)** – File creation and data storage.
 
-## Project Structure
-
-```text
-QR-Code-Generator/
-│
-├── index.js       # Main application file
-├── package.json   # Project dependencies
-├── package-lock.json
-├── qr_img.png     # Generated QR code image
-├── URL.txt        # Stores entered URL or text
-└── README.md      # Project documentation
-```
-
-## Installation
-
-**1. Clone the repository**
-
-```bash
-git clone <your-repository-url>
-```
-
-**2. Navigate to the project directory**
-
-```bash
-cd QR-Code-Generator
-```
-
-**3. Install dependencies**
-
-```bash
-npm install
-```
-
 ## Run the Project
 
 Start the application using:
