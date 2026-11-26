@@ -3,14 +3,6 @@
 
 A lightweight and beginner-friendly QR Code Generator built using **Node.js**. This command-line application allows users to enter any URL or text and instantly generate a scannable QR code image.
 
-## Technologies Used
-
-- **Node.js** – JavaScript runtime environment.
-- **JavaScript** – Application logic.
-- **Inquirer** – Interactive command-line prompts.
-- **qr-image** – QR code generation.
-- **File System (fs)** – File creation and data storage.
-
 ## Run the Project
 
 Start the application using:
